@@ -3,6 +3,13 @@
 # Source: https://github.com/v2fly/domain-list-community/tree/c16efa599b12a9e4b327949b3ed3f8ffff4b33c3/data
 # Adapted with local rules; see README.md and licenses/v2fly-mit.txt.
 payload:
+  # 2026-12-21 additions from current v2fly / MetaCubeX snapshots.
+  - DOMAIN-SUFFIX,blockchair.net
+  - DOMAIN-SUFFIX,delets.cash
+  - DOMAIN-SUFFIX,bybit.eu
+  - DOMAIN-SUFFIX,bybit.kz
+  - DOMAIN-SUFFIX,bybit.org
+  - DOMAIN-SUFFIX,wsot2022.com
 
   # Binance / BNB Chain
   - DOMAIN-SUFFIX,binance.cc

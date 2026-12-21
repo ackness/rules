@@ -3,6 +3,12 @@
   "rules": [
     {
       "domain_suffix": [
+        "blockchair.net",
+        "delets.cash",
+        "bybit.eu",
+        "bybit.kz",
+        "bybit.org",
+        "wsot2022.com",
         "binance.cc",
         "binance.charity",
         "binance.cloud",

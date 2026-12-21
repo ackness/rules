@@ -1,5 +1,5 @@
-# Steam store, community and static assets; reviewed 2026-11-14.
-# https://github.com/v2fly/domain-list-community/blob/777d056afe68b2643c1ef15f80e7bde3dfa149b1/data/steam
+# Steam store, community and static assets; reviewed 2026-12-21.
+# https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/steam
 # Game content delivery is kept in steam-download.yaml.
 payload:
   - DOMAIN-SUFFIX,playartifact.com
@@ -11,12 +11,14 @@ payload:
   - DOMAIN-SUFFIX,steamconnecttest.com
   - DOMAIN-SUFFIX,steamdeck.com
   - DOMAIN-SUFFIX,steamgames.com
+  - DOMAIN-SUFFIX,steamos.cloud
   - DOMAIN-SUFFIX,steampowered.com
   - DOMAIN-SUFFIX,steamstatic.com
   - DOMAIN-SUFFIX,steamusercontent.com
   - DOMAIN-SUFFIX,underlords.com
   - DOMAIN-SUFFIX,valve.net
   - DOMAIN-SUFFIX,valvesoftware.com
+  - DOMAIN-SUFFIX,dota2.com
   - DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net
   - DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
   - DOMAIN,f3b7q2p3.ssl.hwcdn.net

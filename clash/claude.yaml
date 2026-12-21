@@ -11,6 +11,8 @@
 # Baseline attribution: licenses/vpsdance-mit.txt.
 payload:
   - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,ant.dev
+  - DOMAIN-SUFFIX,claudeacademy.com
   - DOMAIN-SUFFIX,anthropic.com.cn
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,clau.de

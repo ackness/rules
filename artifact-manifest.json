@@ -10,12 +10,12 @@
       "size": 13518
     },
     "clash/ai.yaml": {
-      "sha": "b3fa4c948949030b186869dd6d2a54ddcc7c29ca",
-      "size": 8116
+      "sha": "b93fba0d5c9476d60d18a564f5a1471b8db1724c",
+      "size": 8990
     },
     "sing-box/ai.json": {
-      "sha": "cff3cf9f8906cc014b995ed5ca3e2a79a96edff6",
-      "size": 6618
+      "sha": "67faecd945474ac80826c7946f5340462257f940",
+      "size": 7165
     },
     "clash/analysis.yaml": {
       "sha": "fb4ecbcb37fffc013de90b92854da86b42124656",
@@ -58,12 +58,12 @@
       "size": 1135
     },
     "clash/claude.yaml": {
-      "sha": "b5b969d74b2a0051630ab663b6ae21fcd84a4c87",
-      "size": 3649
+      "sha": "91ea6fe916ae456b35c250257e0142f3c8840b41",
+      "size": 3711
     },
     "sing-box/claude.json": {
-      "sha": "05fc824489f9a9d8a8e4ef3a7304d209e845e492",
-      "size": 2383
+      "sha": "9fef27bed4730bbc03c1e049000f4d34c219c0d6",
+      "size": 2431
     },
     "clash/cloudflare.yaml": {
       "sha": "328510846a98db09b02d83862e13415ab594d05f",
@@ -130,12 +130,12 @@
       "size": 3748
     },
     "clash/crypto.yaml": {
-      "sha": "a30ed48d297e3d8ec21d0d169ab480c4e1bc35fb",
-      "size": 16085
+      "sha": "1655a6bcc7f1dd3ac52e4652e0689aa9554068a5",
+      "size": 16328
     },
     "sing-box/crypto.json": {
-      "sha": "c77d10913aa660d4ae1437b5b0c99318f4235d00",
-      "size": 11614
+      "sha": "8b1471410d7e6d9091c7c817a11843401d84c054",
+      "size": 11748
     },
     "clash/direct.list": {
       "sha": "b7e470a1fe5992c9bc6119ac840d3b336cd1552e",
@@ -258,12 +258,12 @@
       "size": 705930
     },
     "clash/reject.yaml": {
-      "sha": "c6d36d5ce61454ad18c05ac6da21392dc7868e2c",
-      "size": 5801856
+      "sha": "22c395a234d5a82e4e4711b08cc45fabbc43deb5",
+      "size": 6298084
     },
     "sing-box/reject.json": {
-      "sha": "7ec711239b7e1ed67c470d6c9a7d754b3fa0810c",
-      "size": 6402960
+      "sha": "28f594f6ccaba3f19377eaaafa797a1f3ad717a5",
+      "size": 6949500
     },
     "clash/socialmedia-domain.list": {
       "sha": "709e0b4022bc4f4cb0aedecad5b8b1ccbbc9dd08",
@@ -290,12 +290,12 @@
       "size": 1010
     },
     "clash/steam.yaml": {
-      "sha": "9b022752dec907682e4d30ecd9a66629c98eb0b0",
-      "size": 1272
+      "sha": "ae43c43ddd547b2ceb3b616a5ad4a378017977bd",
+      "size": 1332
     },
     "sing-box/steam.json": {
-      "sha": "98ea1c6f43e247029e2315b365e21f4be90e99c8",
-      "size": 1050
+      "sha": "5745e10c7845abf0b0c3e8eebc18f450f6625a5f",
+      "size": 1096
     },
     "clash/telegram.list": {
       "sha": "792240b1fb568d241dad3567adc04d9c9a2a0a72",

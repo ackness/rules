@@ -2,6 +2,18 @@
 
 此文件记录来源、筛选理由和各轮维护快照；配置用法见 [README](../README.md)。
 
+## 规则快照更新（2026-12-21）
+
+本轮以当前公开分支快照复核：
+
+- [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community/tree/091604b5a3d20aa5793bbb8fc92033f9c9f59208)，更新 AI、Claude、Crypto 和 Steam 的已确认域名。
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat/tree/35c897fd08a7e79cdc5b75a8a7a8057baa52284f)，用于交叉核对当前 classical provider 内容。
+- [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules/tree/b29f9d899d56cb7f1bc5b5009960873cca5cca8c)，更新 `reject.yaml` 广告与跟踪域名快照。
+
+AI 只新增明确属于海外服务的 Google AI、OpenAI、Grok、Comfy Registry、ElevenLabs、Lovable、Suno、v0、Bolt 和 Undetectable 端点。Qwen、Kling 等大陆可用或地区状态不明确的服务没有并入。原有的 Kimi、Moonshot、MiniMax、Coze、MarsCode、Trae 也从海外 AI provider 移除，避免把大陆服务送入代理。Claude 只补入 `ant.dev` 和 `claudeacademy.com`，共享 LiveKit、Qualtrics、未确认的 ChatGPT 镜像域名继续排除。Crypto 新增 `bybit.eu`、`bybit.kz`、`bybit.org`、`blockchair.net`、`delets.cash` 和 `wsot2022.com`；两个随机哈希域名没有采纳。Steam 补入 `steamos.cloud` 和 `dota2.com`，下载 CDN 继续与商店规则分离。
+
+Telegram 当前上游新增的 `fragment.com`、`ton.org` 和 `toncenter.com` 属于 TON / Fragment 业务，继续留在加密货币边界之外。v2fly 的游戏平台下载分类包含 Riot、Epic、Xbox、Ubisoft、EA 等大量平台，不能直接并入 Steam 下载分类，本轮没有扩大现有下载策略范围。所有生成文件通过 `mise run build` 更新，规则冲突检查使用三个最终输出。
+
 ## 规则源 403 备用读取（2026-11-15）
 
 新增构建产物 `artifact-manifest.json`，记录 catalog 中全部 82 个规则文件的 Git blob SHA-1 和字节数。`mise run build` 同时生成，`mise run check` 检查陈旧或不一致索引。索引不包含自身，避免哈希循环；文件下载仍固定到同一 Git 提交并校验内容，不依赖第三方镜像或额外凭据。

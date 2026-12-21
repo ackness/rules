@@ -1,7 +1,7 @@
 # AI services (classical rules)
-# Reviewed: 2026-11-14
-# Source: https://github.com/v2fly/domain-list-community/tree/777d056afe68b2643c1ef15f80e7bde3dfa149b1/data
-# Cross-check: MetaCubeX/meta-rules-dat@1127bb69cd31beba3d8fd851a9dba92e66eead42
+# Reviewed: 2026-12-21
+# Source comparison: v2fly/domain-list-community@091604b5a3d20aa5793bbb8fc92033f9c9f59208
+# Cross-check: MetaCubeX/meta-rules-dat@35c897fd08a7e79cdc5b75a8a7a8057baa52284f
 # Adapted with local rules; see README.md and licenses/v2fly-mit.txt.
 payload:
 
@@ -230,12 +230,7 @@ payload:
   - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,midjourney.com
-  - DOMAIN-SUFFIX,kimi.ai
-  - DOMAIN-SUFFIX,moonshot.ai
-  - DOMAIN-SUFFIX,minimax.io
-  - DOMAIN-SUFFIX,coze.com
-  - DOMAIN-SUFFIX,marscode.com
-  - DOMAIN-SUFFIX,trae.ai
+  # Mainland-oriented services stay outside this overseas-only provider.
 
   - DOMAIN-SUFFIX,context7.com
   - DOMAIN-SUFFIX,cline.bot
@@ -251,3 +246,28 @@ payload:
 
   # Migrated service-specific framework override.
   - DOMAIN-SUFFIX,devinapps.com
+
+  # 2026-12-21 additions for existing overseas-only providers.
+  # Mainland-oriented or region-ambiguous AI services were intentionally left
+  # out. Shared LiveKit and Qualtrics hosts remain outside this provider.
+  - DOMAIN,alkalicore-pa.clients.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,antigravity.static.usercontent.goog
+  - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN-SUFFIX,searchgpt.com
+  - DOMAIN-SUFFIX,openaimerge.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,comfyregistry.org
+  - DOMAIN-SUFFIX,elevenlabsusercontent.com
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,undetectable.ai

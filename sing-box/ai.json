@@ -133,12 +133,6 @@
         "clawhub.ai",
         "arena.ai",
         "midjourney.com",
-        "kimi.ai",
-        "moonshot.ai",
-        "minimax.io",
-        "coze.com",
-        "marscode.com",
-        "trae.ai",
         "context7.com",
         "cline.bot",
         "commandcode.ai",
@@ -146,7 +140,21 @@
         "typesafe.ai",
         "nousresearch.com",
         "artificialanalysis.ai",
-        "devinapps.com"
+        "devinapps.com",
+        "searchgpt.com",
+        "openaimerge.com",
+        "grokbot.com",
+        "comfyregistry.org",
+        "elevenlabsusercontent.com",
+        "lovable.app",
+        "lovable.dev",
+        "lovableproject.com",
+        "suno.ai",
+        "suno.com",
+        "v0.app",
+        "v0.dev",
+        "bolt.new",
+        "undetectable.ai"
       ]
     },
     {
@@ -192,7 +200,14 @@
         "appsgenaiserver-pa.googleapis.com",
         "ppl-ai-file-upload.s3.amazonaws.com",
         "pplx-res.cloudinary.com",
-        "imagine.meta.com"
+        "imagine.meta.com",
+        "alkalicore-pa.clients.google.com",
+        "alkalimakersuite-pa.clients.google.com",
+        "webchannel-alkalimakersuite-pa.clients.google.com",
+        "aicode.clients.google.com",
+        "aicode.clients6.google.com",
+        "antigravity.static.usercontent.goog",
+        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net"
       ]
     },
     {

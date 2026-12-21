@@ -108,8 +108,8 @@
     },
     "reject.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/f67179385329f4c2c859ce56924f8a92fa7785a8/reject.txt",
-      "sha256": "ace895f4b48fb8b9ff75a94478dc6ecc43de0b1a9c828746dd4c8b9bfe460664"
+      "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/reject.txt",
+      "sha256": "76e3556fab07a7e9e53e6f32d4b8e7dcbda43d11b28cd78da105962fe0590841"
     }
   }
 }
