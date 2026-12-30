@@ -1,7 +1,7 @@
 # AI services (classical rules)
-# Reviewed: 2026-12-21
-# Source comparison: v2fly/domain-list-community@091604b5a3d20aa5793bbb8fc92033f9c9f59208
-# Cross-check: MetaCubeX/meta-rules-dat@35c897fd08a7e79cdc5b75a8a7a8057baa52284f
+# Reviewed: 2026-12-30
+# Source comparison: v2fly/domain-list-community@365e53a8a2b1785bcd0f283f313d48f47a323276
+# Cross-check: MetaCubeX/meta-rules-dat@27b4681be210b4c2fcda963c48c5e8e1dfdead32, VPSDance/ai-proxy-rules@df8b646fe5ed139c429ef00231a17294308d75f8
 # Adapted with local rules; see README.md and licenses/v2fly-mit.txt.
 payload:
 
@@ -75,7 +75,7 @@ payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-  - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
@@ -271,3 +271,30 @@ payload:
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,bolt.new
   - DOMAIN-SUFFIX,undetectable.ai
+
+  # 2026-12-30 additions for verified overseas AI services.
+  # Google AI / Gemini / Antigravity / Stitch (v2fly + VPSDance).
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,google.ai
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
+  - DOMAIN,stitch.googleapis.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,jetski-webchannel.googleapis.com
+  # OpenAI Foundation (v2fly).
+  - DOMAIN-SUFFIX,openaifoundation.org
+  # Meta AI (v2fly).
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,vibes.ai
+  # xAI / Grok (VPSDance).
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com

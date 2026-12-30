@@ -834,3 +834,6 @@ DOMAIN-SUFFIX,netstatic.net
 DOMAIN-SUFFIX,static163.net
 DOMAIN-SUFFIX,lf126.net
 DOMAIN-SUFFIX,lf127.net
+
+# Custom direct domain additions; reviewed 2026-12-30.
+DOMAIN-SUFFIX,kanju.ai

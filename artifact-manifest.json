@@ -10,12 +10,12 @@
       "size": 13518
     },
     "clash/ai.yaml": {
-      "sha": "b93fba0d5c9476d60d18a564f5a1471b8db1724c",
-      "size": 8990
+      "sha": "a728063cc0bda192bea00fb54cc8a74a4b795baa",
+      "size": 10063
     },
     "sing-box/ai.json": {
-      "sha": "67faecd945474ac80826c7946f5340462257f940",
-      "size": 7165
+      "sha": "c97458a09121db35a65f98982cb4ac113e424d0e",
+      "size": 7854
     },
     "clash/analysis.yaml": {
       "sha": "fb4ecbcb37fffc013de90b92854da86b42124656",
@@ -34,20 +34,20 @@
       "size": 986
     },
     "clash/apple-cn-domain.yaml": {
-      "sha": "8a8089783da6e8f87793092be33e43e3ec93c6e0",
+      "sha": "db7823d0812d572e759a15f19221d9893d28aaf9",
       "size": 5094
     },
     "sing-box/apple-cn-domain.json": {
-      "sha": "6a93992ce9d5252b7c7ea52872ddaaad767b1205",
+      "sha": "e9d4842f67348388f18fdd4b7d1aef450db5a6d9",
       "size": 5984
     },
     "clash/apple-domain.yaml": {
-      "sha": "32b2085c78fd34733b9922f49af16eed87bb0dae",
-      "size": 47703
+      "sha": "c1def652f9fc05a412683720872d69f9f006488c",
+      "size": 44620
     },
     "sing-box/apple-domain.json": {
-      "sha": "4fd9623f6914842bd45ebda8a16d0ccf34353c12",
-      "size": 53629
+      "sha": "8c4c3851c30672982c8b6eccbf661a902692b196",
+      "size": 50235
     },
     "clash/browser-webrtc.yaml": {
       "sha": "30dd0a9d775f8c8da428c83a0dc64d7a1bbc9f09",
@@ -90,12 +90,12 @@
       "size": 8213
     },
     "clash/cn-domain.yaml": {
-      "sha": "8f2f0e56a1ca193b4bd3c35359fc95b2497b2104",
-      "size": 2274663
+      "sha": "a91c5bb29ebbb9c03819331b5a25bad5357d2b91",
+      "size": 2238977
     },
     "sing-box/cn-domain.json": {
-      "sha": "e734f4b508dae862b55fa1b75a44c26611aed676",
-      "size": 2605266
+      "sha": "befccd7b2d45d352bee04e0e53eac78301413303",
+      "size": 2564072
     },
     "clash/cn-games.yaml": {
       "sha": "76337845d29083fd5d38ed39a70b7223c7bee805",
@@ -114,12 +114,12 @@
       "size": 5899
     },
     "clash/cn-ipcidr.yaml": {
-      "sha": "bc96cf1cd4a3546572a1efd91d8623d3a8d3fb17",
-      "size": 211485
+      "sha": "23f9c791c00d956534d5247b0dc1e89804f82509",
+      "size": 119249
     },
     "sing-box/cn-ipcidr.json": {
-      "sha": "50e2fdc8548ef324dccf0bca9206d8951f74c2ac",
-      "size": 259751
+      "sha": "139ad91b587b5f87605623cb9f6e149c0406e20c",
+      "size": 146335
     },
     "clash/crypto-regional.yaml": {
       "sha": "28c2d88933e3fa3a0de4ba2ba3fa4664fcb590f0",
@@ -130,28 +130,28 @@
       "size": 3748
     },
     "clash/crypto.yaml": {
-      "sha": "1655a6bcc7f1dd3ac52e4652e0689aa9554068a5",
-      "size": 16328
+      "sha": "4c37adf7c65b9c6c4bacde38dc5674e7c41f96e8",
+      "size": 16415
     },
     "sing-box/crypto.json": {
-      "sha": "8b1471410d7e6d9091c7c817a11843401d84c054",
-      "size": 11748
+      "sha": "22df08cc9eb0fe7c059dca6047092a5764d21331",
+      "size": 11768
     },
     "clash/direct.list": {
-      "sha": "b7e470a1fe5992c9bc6119ac840d3b336cd1552e",
-      "size": 23014
+      "sha": "1195c419ea95b0dc50d3b9a023ef3ee60d97751b",
+      "size": 23093
     },
     "sing-box/direct.json": {
-      "sha": "5346e702c0c683744f5e22e689b39d73b5f4e74e",
-      "size": 20351
+      "sha": "678d05aa1840e1d794061c0ee1d465e1353bfef6",
+      "size": 20371
     },
     "clash/disney-domain.yaml": {
-      "sha": "60282eab002e2a7999bb43eec7904c405c87a35f",
-      "size": 5476
+      "sha": "8378963f8573988f69e38a04cbb0b4e69f932cdb",
+      "size": 5407
     },
     "sing-box/disney-domain.json": {
-      "sha": "26ae4fcce28494cdcd276be9cbfaf73be1395417",
-      "size": 6270
+      "sha": "ed5cefb1e3d3416095086be46a148f08cf6ed1ef",
+      "size": 6191
     },
     "clash/download.list": {
       "sha": "71627c6939cb06cb36527370f37280b5409aa589",
@@ -170,36 +170,36 @@
       "size": 1954
     },
     "clash/gits-domain.yaml": {
-      "sha": "8cce5055db2eb4e9d9cb3254bd459c6e28f3b244",
-      "size": 2943
+      "sha": "7bc2561fc50d058193050a31bee6dd92066cf24a",
+      "size": 1987
     },
     "sing-box/gits-domain.json": {
-      "sha": "d4c6c335296ff575d37893836c24e7ef0599c9cc",
-      "size": 3348
+      "sha": "3585a5349f6e561efbf0cd1204aaa0aaf6574a87",
+      "size": 2235
     },
     "clash/google-domain.yaml": {
-      "sha": "6c242682852b0f9ba8c04acfb73e32827938fc77",
-      "size": 24953
+      "sha": "255b466c5850055e486c23a0793c2e56dcf0150c",
+      "size": 21997
     },
     "sing-box/google-domain.json": {
-      "sha": "273a6abe76ca47b2adfa5e0e27a56ccb74a1171e",
-      "size": 28775
+      "sha": "57bb920176298cb8cc95a53f8b716ef70d250266",
+      "size": 25309
     },
     "clash/google-ipcidr.yaml": {
-      "sha": "f468ff101d690c71e5f49273c40fe6e25b93222d",
-      "size": 215820
+      "sha": "28fa6b3dd005a862ec4324dd2319010d5e8b4b4b",
+      "size": 176432
     },
     "sing-box/google-ipcidr.json": {
-      "sha": "36c03971d13bbbef647c56ce5168591bbb84e53d",
-      "size": 255781
+      "sha": "2a1b06e69d8103ec275744188e09b2b4077395fc",
+      "size": 209988
     },
     "clash/hbo-domain.yaml": {
-      "sha": "dc605c08744252e7d70c3789db1a12d00ef01dd3",
-      "size": 1357
+      "sha": "e5a5ca721ad1f049fad084787c3b17b8ea553fc2",
+      "size": 1393
     },
     "sing-box/hbo-domain.json": {
-      "sha": "1655aa130fd64e923144af17f2fae432225e4788",
-      "size": 1624
+      "sha": "79a892b47395190b4c2a5302104b95c9da4a366b",
+      "size": 1703
     },
     "clash/lan.yaml": {
       "sha": "dcfc28df0e08ad8507428eeee1920656c4007712",
@@ -210,11 +210,11 @@
       "size": 481
     },
     "clash/netflix-domain.yaml": {
-      "sha": "ed4cca5da139f65984cf489e751b7e04d2b313e4",
+      "sha": "d8e1858d8b8555a9bf9fd81376f06892d84e5908",
       "size": 608
     },
     "sing-box/netflix-domain.json": {
-      "sha": "00b4ab99ba90e09e24cf25cfba48f3e1d5ac8e06",
+      "sha": "bff9107fcc72bc334bda5e7cd66c93925f8b92d0",
       "size": 752
     },
     "clash/netflix-ipcidr.yaml": {
@@ -226,19 +226,19 @@
       "size": 3662
     },
     "clash/primevideo-domain.yaml": {
-      "sha": "4084f90ad6d26d72c449a139aeace9669b456f1d",
+      "sha": "2258afa96da810aa8317c385c5f02ed3d49ad93f",
       "size": 714
     },
     "sing-box/primevideo-domain.json": {
-      "sha": "6719d2c50b389354a3fc8314d59d0c0893c74011",
+      "sha": "2ca26b63a3d86f36c838f9f26fcfdb1e2fdcbf96",
       "size": 916
     },
     "clash/private-domain.yaml": {
-      "sha": "3c919e094687c9c909eb93e3a39374f73c0b827a",
+      "sha": "3e6a84e1422a0715094bfe87b4e151afe327fd9e",
       "size": 3543
     },
     "sing-box/private-domain.json": {
-      "sha": "db727719f8a916d57b10ccf798354cbd97b8b02c",
+      "sha": "e2777a5adf0ba437c0820feadb3aef49615e1b8c",
       "size": 4077
     },
     "clash/private-ipcidr.yaml": {
@@ -250,35 +250,35 @@
       "size": 497
     },
     "clash/proxy-domain.yaml": {
-      "sha": "33d50adc0a83e9bf62dd3e695f4b41114636e8a5",
-      "size": 622354
+      "sha": "30b5b3ecef0838143f8335220e4ce6d1edaea60e",
+      "size": 609015
     },
     "sing-box/proxy-domain.json": {
-      "sha": "4d78cf03f5d394c5f280a2e4abb3f2ff5a01a879",
-      "size": 705930
+      "sha": "13913d5d55753a77019b0eb4d3eb0d90de90af26",
+      "size": 690334
     },
     "clash/reject.yaml": {
-      "sha": "22c395a234d5a82e4e4711b08cc45fabbc43deb5",
-      "size": 6298084
+      "sha": "01400595556be5daf0c74d4e8fbb456d36d16c9f",
+      "size": 6435618
     },
     "sing-box/reject.json": {
-      "sha": "28f594f6ccaba3f19377eaaafa797a1f3ad717a5",
-      "size": 6949500
+      "sha": "492ce2ed33a3307bf3f65f3d56eeb13d2c337503",
+      "size": 7103051
     },
     "clash/socialmedia-domain.list": {
-      "sha": "709e0b4022bc4f4cb0aedecad5b8b1ccbbc9dd08",
-      "size": 13474
+      "sha": "08defa2ba00e67ce851f9c7c910f7274fcdbb84a",
+      "size": 12305
     },
     "sing-box/socialmedia-domain.json": {
-      "sha": "2bcd30651daf1b0e7474770b077022b1387c919a",
-      "size": 20616
+      "sha": "ab7f54c3b61c6a4ed2a7b1530153e733b75bed27",
+      "size": 18807
     },
     "clash/spotify-domain.yaml": {
-      "sha": "929b42cec8f17ac597ba6c7e9f17b759918f9397",
+      "sha": "5dda74678ff84e52af7d6e8654f0d063a6903f52",
       "size": 802
     },
     "sing-box/spotify-domain.json": {
-      "sha": "a95231ddefffb7ca27b93918ae653e63ba8b26ae",
+      "sha": "d93d9397435c17f953cf82b21db72b9ba786fc42",
       "size": 1016
     },
     "clash/steam-download.yaml": {
@@ -298,12 +298,12 @@
       "size": 1096
     },
     "clash/telegram.list": {
-      "sha": "792240b1fb568d241dad3567adc04d9c9a2a0a72",
-      "size": 1259
+      "sha": "53410053ef8fe0bc9b2bb0e7098f5fff4325a5b8",
+      "size": 1282
     },
     "sing-box/telegram.json": {
-      "sha": "4c6a8adca25679f50e991e392014d9ef99de0926",
-      "size": 916
+      "sha": "a44f8528a6bf24bac071f5c671e69e5827aabb18",
+      "size": 936
     },
     "clash/tencent-direct.yaml": {
       "sha": "87f05a37c0a923bb8ef594c74bee40153930f536",
@@ -322,12 +322,12 @@
       "size": 615
     },
     "clash/youtube-domain.yaml": {
-      "sha": "894b3a6b37358d10c243c16c0c4a3219e3c902ce",
-      "size": 3821
+      "sha": "8b83d1dde9b04ac888ac4ab5f23d8c164fb1d99c",
+      "size": 4177
     },
     "sing-box/youtube-domain.json": {
-      "sha": "7cb1ad138b02de567a7b6f3cfe8f2fc473bb883a",
-      "size": 4467
+      "sha": "a27eb97b273a7a7bde4f3bb9b24d775b0de21cb8",
+      "size": 4883
     }
   }
 }

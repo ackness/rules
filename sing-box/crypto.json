@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "nano.org",
         "blockchair.net",
         "delets.cash",
         "bybit.eu",

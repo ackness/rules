@@ -1,30 +1,32 @@
 {
-  "updated": "2026-11-14T08:05:22Z",
+  "updated": "2026-12-30T05:08:00Z",
   "files": {
     "youtube-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/youtube.yaml",
-      "sha256": "ec32854438b8ad4e2f2f2ee0d578834c667f1d0cec4c82357e34629452d2fc5d"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/youtube.yaml",
+      "sha256": "c5ad6cc99d9d3375e1e37aee5158b2bb69bdb53dc19b99ddeed2bac7fc6d85a3"
     },
     "google-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/google.yaml",
-      "sha256": "ed9c90c9e917edb587a7a96f2fd4bc31fb2e531a16e8f7d23b09a411481a13dd"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/google.yaml",
+      "sha256": "e9c06727265a8057ef2b14d7bbde9aae7bce2ddd65bc4fdeb4203a513ab36af5"
     },
     "google-ipcidr.yaml": {
       "behavior": "ipcidr",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geoip/google.yaml",
-      "sha256": "63f9d20349549dd26b26ae93903f1c521f711a557eca5f34c0c31761ded631e5"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geoip/google.yaml",
+      "sha256": "d1839414c8e5b6563905913c8f0e1e33f95b832b9fabe3b295eaa288b82ad773"
     },
     "gits-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/github.yaml",
-      "sha256": "853d65050294ae97949c5bf44f0b070835ef5083c9d2599e65f28b2bbc8ba17d",
-      "upstreamSha256": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/github.yaml",
+      "sha256": "f6596b0c2e4fceb0b7e9d5c1e9f66753e8489b07b37f66e3a8a1f9be72415b05",
+      "upstreamSha256": "f71a5effb2c67d0398d58d3b420169a26bd34241f945352e9486bf22a5ebaead",
       "additionalSources": [
-        "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+        "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+        "https://github.com/v2fly/domain-list-community/commit/2a3527922cb4c694635361a0859d45b136a6311b"
       ],
       "localAdditions": [
+        "productionresultssa*.blob.core.windows.net",
         "production-copilot-host-centralus.webpubsub.azure.com",
         "production-copilot-host-centralus-02.webpubsub.azure.com",
         "production-copilot-host-eastasia.webpubsub.azure.com",
@@ -38,23 +40,23 @@
     },
     "socialmedia-domain.list": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/6864f3e1116f3f0dc1be8456911017fc9f73d98a/meta/domain/socialmedia.list",
-      "sha256": "00c1bf7e502b181e1457bf875df81e155b6b05b9199b9cb3ed7beeff2c8f6e17"
+      "source": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/911fb73c104d9fe40d08d2c11a468d20edf13cdd/meta/domain/socialmedia.list",
+      "sha256": "e849bc25a23d803f70d77593d74f5a0d515ad22b491e754ab2a1f914c43aa7d7"
     },
     "apple-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/apple.yaml",
-      "sha256": "6600c80b13a3b74f7541f8facd5602d0ca791567abadf711d73046c8b1eb880a"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/apple.yaml",
+      "sha256": "9e7e064f073094ac6696fb024060d47053957f4975689ed2358119906d964426"
     },
     "apple-cn-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/apple-cn.yaml",
-      "sha256": "97a0f9d9d843280516f88ee6473cf76c50ffd4c819680b9512b1de9d0335d928"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/apple-cn.yaml",
+      "sha256": "6d82aa5e96308e6747e4a67499147285187204bdb72905f311711381573226d2"
     },
     "private-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/private.yaml",
-      "sha256": "7f396a73bf5c01725cf4a51e6089239491a0d8cb3c808bd1c524d78391221440"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/private.yaml",
+      "sha256": "4b7ccadb3a7f4c2474a0fedd207447b31aeeb4dd38d288d085573890bc51b383"
     },
     "private-ipcidr.yaml": {
       "behavior": "ipcidr",
@@ -63,53 +65,53 @@
     },
     "proxy-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/geolocation-!cn.yaml",
-      "sha256": "19298e4f8f98f5ea38ad162125b5b3d165ca116fc03f8514e3bfdbb79083168a"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/geolocation-!cn.yaml",
+      "sha256": "d9500e194425cf8f8f9842f0379119691f907c349a92429f67d845f0aab1846b"
     },
     "cn-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/cn.yaml",
-      "sha256": "f03c301bc6ef21349da52b377e164aa1518f5549188575bc08b4e4436651b620"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/cn.yaml",
+      "sha256": "6e534799ed26e61406f062fa9b0472d8c0dc6d8fb8a4c67c3f0e75b0ffe341f6"
     },
     "cn-ipcidr.yaml": {
       "behavior": "ipcidr",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geoip/cn.yaml",
-      "sha256": "3580f5e09a149285105a64a371ba68147a936d8e1d5d849fade8c68203285ade"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geoip/cn.yaml",
+      "sha256": "a7bc840a24b8e1ec60240d746ee3de97b1dcf4fdf1b588532f9c44712751f7f6"
     },
     "netflix-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/netflix.yaml",
-      "sha256": "8df5a09035034ed72169f566ccc08779f30cebc2bf47681bf512fceef1296a68"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/netflix.yaml",
+      "sha256": "13271c9a881e984c930c100e264b80f74ff070691b16ecfb56eea4ec6ff90b40"
     },
     "netflix-ipcidr.yaml": {
       "behavior": "ipcidr",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geoip/netflix.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geoip/netflix.yaml",
       "sha256": "409cee1a04e691b033057429b3ecf2d3fb306ef199ec98316cbd5b4eab500084"
     },
     "disney-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/disney.yaml",
-      "sha256": "21fee1a588ef81d49cb45714f7efa4d85c05af2b315443f6d55a4fbab6168391"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/disney.yaml",
+      "sha256": "059c3fdb0f4ff92b55e97debe4df911759cca712d014d408d0b35855fd17f672"
     },
     "hbo-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/hbo.yaml",
-      "sha256": "cbc98f5511023616dd4d169012978b9dd13d218b7cae0eae85ab0f5266a47ff1"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/hbo.yaml",
+      "sha256": "89992411735095a9e92e513d2ef02c984d7c3220fb3127ee91a80c5a13b23f6b"
     },
     "primevideo-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/primevideo.yaml",
-      "sha256": "69e06a9273c19da61fc7fee1a026272f8d10e49928b5f06cfe7cf1917b848561"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/primevideo.yaml",
+      "sha256": "bb56be0f24c737d9a081e28a3649d08d7a2d622824b59bee533cde2bbc67223b"
     },
     "spotify-domain.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1127bb69cd31beba3d8fd851a9dba92e66eead42/geo/geosite/spotify.yaml",
-      "sha256": "385c642d4b578412e43efb6594fa5de3d296f3b31959e5e1520d39213e452347"
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/spotify.yaml",
+      "sha256": "0f2b2874c2a92c7c8dab86590a194e3feff79267675daf25f969b97c89c6b4ab"
     },
     "reject.yaml": {
       "behavior": "domain",
-      "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/b29f9d899d56cb7f1bc5b5009960873cca5cca8c/reject.txt",
-      "sha256": "76e3556fab07a7e9e53e6f32d4b8e7dcbda43d11b28cd78da105962fe0590841"
+      "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/c3a755d47a8760e5a1b767479f5c741a9fbe60c2/reject.txt",
+      "sha256": "50e9449af4edd76c4ea2066cff859e1a77f40b9f57000d7847fe66191557e23e"
     }
   }
 }

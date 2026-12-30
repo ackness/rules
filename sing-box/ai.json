@@ -32,6 +32,7 @@
         "generativelanguage.googleapis.com",
         "proactivebackend-pa.googleapis.com",
         "robinfrontend-pa.googleapis.com",
+        "ai.google.dev",
         "generativeai.google",
         "makersuite.google.com",
         "ai.studio",
@@ -154,7 +155,22 @@
         "v0.app",
         "v0.dev",
         "bolt.new",
-        "undetectable.ai"
+        "undetectable.ai",
+        "ai.dev",
+        "g.ai",
+        "gemma.ai",
+        "google.ai",
+        "antigravity.google.com",
+        "stitch.google.com",
+        "openaifoundation.org",
+        "ai.meta.com",
+        "aidemos.meta.com",
+        "llama.com",
+        "metaaiusercontent.com",
+        "muse.ai",
+        "vibes.ai",
+        "grokusercontent.com",
+        "spacexsi.com"
       ]
     },
     {
@@ -182,7 +198,6 @@
         "production-copilot-host.webpubsub.azure.com",
         "default.exp-tas.com",
         "sydney.bing.com",
-        "ai.google.dev",
         "alkalicore-pa.clients6.google.com",
         "alkalimakersuite-pa.clients6.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com",
@@ -207,7 +222,13 @@
         "aicode.clients.google.com",
         "aicode.clients6.google.com",
         "antigravity.static.usercontent.goog",
-        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net"
+        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+        "stitch.googleapis.com",
+        "alkalimakersuiteapplets.pa.clients.google.com",
+        "alkalimakersuiteapplets.pa.clients6.google.com",
+        "aisandbox-pa-webchannel.clients6.google.com",
+        "antigravity-cli-auto-updater-974169037036.us-central1.run.app",
+        "jetski-webchannel.googleapis.com"
       ]
     },
     {

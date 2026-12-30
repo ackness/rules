@@ -136,10 +136,12 @@ const cases = {
       'production-copilot-host-centralus.webpubsub.azure.com', 'production-copilot-host-centralus-02.webpubsub.azure.com',
       'production-copilot-host-austriaeast.webpubsub.azure.com', 'production-copilot-host-westus3.webpubsub.azure.com',
       'production-copilot-host.webpubsub.azure.com', 'default.exp-tas.com', 'copilot-reports-region1.b01.azurefd.net',
-      'usagereportsregion1.blob.core.windows.net'],
+      'usagereportsregion1.blob.core.windows.net', 'productionresultssa0.blob.core.windows.net',
+      'productionresultssa25.blob.core.windows.net'],
     no: ['github.com.example.org', 'mygithub.com', 'other.s3.amazonaws.com', 'gh-proxy.com', 'github.akams.cn',
       'other.webpubsub.azure.com', 'other.blob.core.windows.net', 'other.b01.azurefd.net',
       'copilot-reports-x.y.b01.azurefd.net', 'evilcopilot-reports-x.b01.azurefd.net',
+      'productionresultssa1.evil.blob.core.windows.net',
       'production-copilot-host-westus.webpubsub.azure.com.example.org'],
   },
 };

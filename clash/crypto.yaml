@@ -1,8 +1,11 @@
 # Crypto services (classical rules)
-# Domain coverage reviewed: 2026-11-14; regional routing: crypto-regional.yaml.
-# Source: https://github.com/v2fly/domain-list-community/tree/c16efa599b12a9e4b327949b3ed3f8ffff4b33c3/data
+# Domain coverage reviewed: 2026-12-30; regional routing: crypto-regional.yaml.
+# Source: https://github.com/v2fly/domain-list-community/tree/365e53a8a2b1785bcd0f283f313d48f47a323276/data
 # Adapted with local rules; see README.md and licenses/v2fly-mit.txt.
 payload:
+  # 2026-12-30 additions from v2fly / MetaCubeX snapshots.
+  - DOMAIN-SUFFIX,nano.org
+
   # 2026-12-21 additions from current v2fly / MetaCubeX snapshots.
   - DOMAIN-SUFFIX,blockchair.net
   - DOMAIN-SUFFIX,delets.cash

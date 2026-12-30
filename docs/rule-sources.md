@@ -2,6 +2,25 @@
 
 此文件记录来源、筛选理由和各轮维护快照；配置用法见 [README](../README.md)。
 
+## 规则快照更新（2026-12-30）
+
+本轮复核公开上游分支及官方网络数据源：
+
+- [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community/tree/365e53a8a2b1785bcd0f283f313d48f47a323276)，复核 AI、Claude、Crypto、Telegram、Twitter、Steam、Cloudflare、GitHub 及流媒体变更。
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat/tree/27b4681be210b4c2fcda963c48c5e8e1dfdead32)（2026-12-24 迁移至 Go 构建器并完成子域去重），同步 YouTube、Google、GitHub、Apple、流媒体、国内／代理兜底及地理 IP 快照。
+- [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules/tree/c3a755d47a8760e5a1b767479f5c741a9fbe60c2)，更新 `reject.yaml`（217168 → 222185）。
+- [QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set/tree/911fb73c104d9fe40d08d2c11a468d20edf13cdd)，更新 `socialmedia-domain.list`（779 → 707，上游已移除停更来源并清理 Facebook 开源/开发域及 `grok.com`）。
+- [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules/tree/df8b646fe5ed139c429ef00231a17294308d75f8)，交叉核对 Anthropic、Google AI / Antigravity 与 xAI 端点。
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/0b6897dc17e0c513d25449c935a9694818e32f0c) 对应分类文件头日期无新变化（2024–2026-10），未引入增量；RIPE AS399358（3 段前缀）、Telegram CIDR（14 段）与 SteamPipe 服务器抽样（100/100 覆盖）均与本地一致。
+
+核心变更与边界说明：
+
+- **直连补充**：按用户要求在 `direct.list` 单独加入 `DOMAIN-SUFFIX,kanju.ai`。
+- **AI**：补充已核实的海外 AI 端点，包括 Google AI / Antigravity / Stitch（`ai.dev`、`g.ai`、`gemma.ai`、`google.ai`、`antigravity.google.com`、`stitch.google.com`、`stitch.googleapis.com`、`alkalimakersuiteapplets.pa.clients{,6}.google.com`、`aisandbox-pa-webchannel.clients6.google.com`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app`、`jetski-webchannel.googleapis.com`，并将 `ai.google.dev` 调整为后缀匹配）、OpenAI Foundation（`openaifoundation.org`）、Meta AI（`ai.meta.com`、`aidemos.meta.com`、`llama.com`、`metaaiusercontent.com`、`muse.ai`、`vibes.ai`）及 xAI（`grokusercontent.com`、`spacexsi.com`）。共享图片主机 `lh3.googleusercontent.com`、Sentry/Datadog/Qualtrics 遥测、共享 LiveKit 与大陆／地区不明确 AI 服务继续排除。
+- **Telegram / Crypto**：`telegram.list` 补入 `stel.com`（v2fly PR #4559，官方 Telegram-iOS 备用域名，解析在 Telegram `149.154.160.0/20` 网段内），TON / Fragment 继续排除；`crypto.yaml` 补入 `nano.org`（v2fly PR #4524），两个随机哈希域名继续排除。`claude.yaml` 已覆盖上游全部官方域名与宣告 IP，无变更；`twitter-domain.yaml` 上游仅新增 `@ads`/`@telemetry` 主机，未采纳。
+- **GitHub**：v2fly PR #4537 将 `productionresultssa0..19.blob.core.windows.net` 改为正则，导致 MetaCubeX 的 domain 快照不再输出这 20 条主机。本轮在 `gits-domain.yaml` 的 `localAdditions` 中以单标签通配 `productionresultssa*.blob.core.windows.net` 保留并扩展 GitHub Actions / Copilot 结果存储覆盖，其余 9 条 Copilot allowlist 补充保持不变。
+- **地理与兜底快照**：`youtube-domain.yaml`（178 → 194）、`hbo-domain.yaml`（65 → 66，补 CloudFront 主机）、`apple-domain.yaml`（1794 → 1669，新增专用 CDN 后缀并清理旧防伪域）、`google-domain.yaml`（1078 → 984，子域去重并补新域）、`disney-domain.yaml`（224 → 222，子域去重）、`google-ipcidr.yaml`（7979 → 6698）、`proxy-domain.yaml`（27308 → 27013）与 `cn-domain.yaml`（110177 → 108686）同步至 MetaCubeX 最新快照。`cn-ipcidr.yaml` 从 9640 缩减至 5404，系上游 Loyalsoldier/geoip 于 2026-12-11 将 `cn` 切换为 `gaoyifan/china-operator-ip` 的 BGP 宣告前缀（未宣告的 RIR 登记段拆入 `cn-without-bgp`）。`private-ipcidr.yaml` 仍维持本地 18 条，不引入 NAT64 及文档／特殊用途网段。
+
 ## 规则快照更新（2026-12-21）
 
 本轮以当前公开分支快照复核：
