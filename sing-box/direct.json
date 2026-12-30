@@ -786,8 +786,7 @@
         "netstatic.net",
         "static163.net",
         "lf126.net",
-        "lf127.net",
-        "kanju.ai"
+        "lf127.net"
       ]
     },
     {
@@ -843,6 +842,11 @@
         "LeagueClientUxRender.exe",
         "wegame.exe",
         "wegame_env.exe"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^(?:[^.]+\\.)*kanju[a-z0-9-]*\\.(?:[a-z][a-z]+|(?:com|net|org|co)\\.[a-z][a-z])$"
       ]
     }
   ]

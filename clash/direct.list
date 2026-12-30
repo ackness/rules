@@ -836,4 +836,5 @@ DOMAIN-SUFFIX,lf126.net
 DOMAIN-SUFFIX,lf127.net
 
 # Custom direct domain additions; reviewed 2026-12-30.
-DOMAIN-SUFFIX,kanju.ai
+# Match kanju.ai, kanju91.com, static.kanju93.com and rotating kanju* mirrors.
+DOMAIN-REGEX,^(?:[^.]+\.)*kanju[a-z0-9-]*\.(?:[a-z][a-z]+|(?:com|net|org|co)\.[a-z][a-z])$

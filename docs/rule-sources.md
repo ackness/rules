@@ -15,7 +15,7 @@
 
 核心变更与边界说明：
 
-- **直连补充**：按用户要求在 `direct.list` 单独加入 `DOMAIN-SUFFIX,kanju.ai`。
+- **直连补充**：按用户要求在 `direct.list` 加入 `DOMAIN-REGEX,^(?:[^.]+\.)*kanju[a-z0-9-]*\.(?:[a-z][a-z]+|(?:com|net|org|co)\.[a-z][a-z])$`，覆盖 `kanju.ai`、`kanju91.com`、`static.kanju93.com` 等各类旋转子域／镜像域名。
 - **AI**：补充已核实的海外 AI 端点，包括 Google AI / Antigravity / Stitch（`ai.dev`、`g.ai`、`gemma.ai`、`google.ai`、`antigravity.google.com`、`stitch.google.com`、`stitch.googleapis.com`、`alkalimakersuiteapplets.pa.clients{,6}.google.com`、`aisandbox-pa-webchannel.clients6.google.com`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app`、`jetski-webchannel.googleapis.com`，并将 `ai.google.dev` 调整为后缀匹配）、OpenAI Foundation（`openaifoundation.org`）、Meta AI（`ai.meta.com`、`aidemos.meta.com`、`llama.com`、`metaaiusercontent.com`、`muse.ai`、`vibes.ai`）及 xAI（`grokusercontent.com`、`spacexsi.com`）。共享图片主机 `lh3.googleusercontent.com`、Sentry/Datadog/Qualtrics 遥测、共享 LiveKit 与大陆／地区不明确 AI 服务继续排除。
 - **Telegram / Crypto**：`telegram.list` 补入 `stel.com`（v2fly PR #4559，官方 Telegram-iOS 备用域名，解析在 Telegram `149.154.160.0/20` 网段内），TON / Fragment 继续排除；`crypto.yaml` 补入 `nano.org`（v2fly PR #4524），两个随机哈希域名继续排除。`claude.yaml` 已覆盖上游全部官方域名与宣告 IP，无变更；`twitter-domain.yaml` 上游仅新增 `@ads`/`@telemetry` 主机，未采纳。
 - **GitHub**：v2fly PR #4537 将 `productionresultssa0..19.blob.core.windows.net` 改为正则，导致 MetaCubeX 的 domain 快照不再输出这 20 条主机。本轮在 `gits-domain.yaml` 的 `localAdditions` 中以单标签通配 `productionresultssa*.blob.core.windows.net` 保留并扩展 GitHub Actions / Copilot 结果存储覆盖，其余 9 条 Copilot allowlist 补充保持不变。
